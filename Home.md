@@ -1,5 +1,5 @@
 # Welcome to MOSSChair! 
-We are a project based at Boston University. We started as an ECE Senior Design Project funded by Professor Osama Alshayk and worked on by members Sebastian Gangemi (ENG CE '24), Aya Kassem (ENG CE '24), Norbert Malik (ENG ME '24) and Maha Noor (ENG BME & EE '24). Our vision is simple: to create an open-source collaborative space for modular smart wheelchair developers and users. 
+We are a project based at Boston University. We started as an ECE Senior Design Project for the 2023-2024 school year, funded by Professor Osama Alshayk and worked on by members Sebastian Gangemi (ENG CE '24), Aya Kassem (ENG CE '24), Norbert Malik (ENG ME '24) and Maha Noor (ENG BME & EE '24). Our vision is simple: to create an open-source collaborative space for modular smart wheelchair developers and users. 
 
 ***
 ## Problem Statement
