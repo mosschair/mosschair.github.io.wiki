@@ -47,6 +47,17 @@ This navigation subfolder contains the following files:
 **Hardware**: Microphone and Arduino for receiving voice commands and sending them to the wheelchair respectively.
 
 
+### **control_chair.ino**
+
+* **Description**: Code uploaded on the Arduino used by all the Python files for the wheelchair control.
+
+* **Main Functions**: Waits for commands via serial input and sends corresponding PWM signals to the motors.
+
+* **Dependencies:**
+
+**Hardware**: Arduino.
+
+
 ### **test_audio.py**
 
 * **Description**: Tests the functionality of the microphone setup for audio input.
@@ -58,6 +69,8 @@ This navigation subfolder contains the following files:
 **Libraries**: pyaudio
 
 **Hardware**: Microphone, typically a USB microphone as specified in the script.
+
+
 
 ### **test_speech.py**
 
@@ -134,8 +147,6 @@ The following steps can be followed to create a virtual environment with the req
 3. Install all the libraries: pip3 install -r requirements.txt
 
 
-
-
-
+# 2. **The Object Detection Software**
 
 
