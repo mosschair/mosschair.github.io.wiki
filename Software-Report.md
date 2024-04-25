@@ -3,7 +3,7 @@ The software of the MOSSChair is split into 3 main categories:
 * The object detection software
 * The robotic arm software
 
-**#  1. The Navigation Software**
+** #  1. The Navigation Software**
 
 The navigation software itself is made of two different parts:
 
