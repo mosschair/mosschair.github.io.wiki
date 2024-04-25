@@ -88,6 +88,10 @@ This navigation subfolder contains the following files:
 **Hardware**: Microphone, typically a USB microphone as specified in the script.
 
 
+The files directly used in the control_chair folder are control_chair_keys.py, control_chair_speech.py, and control_chair.ino. The following is a flow chart of what these files depend on to run:
+![image](https://github.com/mosschair/mosschair.github.io/assets/167789006/c65ae543-57f9-4cee-9bc2-da1c1658e136)
+
+
 
 ### **test_speech.py**
 
