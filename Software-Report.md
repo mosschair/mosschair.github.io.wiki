@@ -9,21 +9,21 @@ The navigation software itself is made of two different parts:
 
 * **The control_chair folder**: this is the main part of the navigation software, and it contains all the functions we have used to implement the different navigation modules of the MOSSChair
 
-*** nav_algorithm folder**: this folder contains code that we have started writing in order to kick start future teams' work towards an autonomous navigation algorithm using LIDAR. Autonomous navigation was one of our reach goals, and despite not having the time to implement it during the scope of this project, the files in this folder might help future teams get started with the implementation of the LIDAR navigation module.
+* **nav_algorithm folder**: this folder contains code that we have started writing in order to kick start future teams' work towards an autonomous navigation algorithm using LIDAR. Autonomous navigation was one of our reach goals, and despite not having the time to implement it during the scope of this project, the files in this folder might help future teams get started with the implementation of the LIDAR navigation module.
 
-*** requirements.txt**: this file contains all the required libraries to create a working virtual environment for the navigation module of the wheelchair.
+* **requirements.txt**: this file contains all the required libraries to create a working virtual environment for the navigation module of the wheelchair.
 
 
-**## control_chair:**
+## **control_chair:**
 This navigation subfolder contains the following files:
 
-**### control_chair_keys.py**
+### **control_chair_keys.py**
 
-*** Description**: This module facilitates key-based control of the wheelchair using a keyboard interface.
+* **Description**: This module facilitates key-based control of the wheelchair using a keyboard interface.
 
-*** Main Functions**: Captures key presses to command wheelchair movements such as forward (up arrow), backward (down arrow), turning (right arrow for right turns, left arrow for left turns) and stopping (on key release).
+* **Main Functions**: Captures key presses to command wheelchair movements such as forward (up arrow), backward (down arrow), turning (right arrow for right turns, left arrow for left turns) and stopping (on key release).
 
-*** Dependencies:**
+* **Dependencies:**
 
 **Libraries**: serial, curses
 
@@ -32,13 +32,13 @@ This navigation subfolder contains the following files:
 **Configurations**: System configurations for serial ports.
 
 
-**### control_chair_speech.py**
+### **control_chair_speech.py**
 
-*** Description**: Manages voice command recognition to control the wheelchair.
+* **Description**: Manages voice command recognition to control the wheelchair.
 
-*** Main Functions**: Processes spoken commands to control the wheelchair's movements.
+* **Main Functions**: Processes spoken commands to control the wheelchair's movements.
 
-*** Dependencies:**
+* **Dependencies:**
 
 **Libraries**: sys, os, pyaudio, serial, google.cloud.speech
 
@@ -47,25 +47,25 @@ This navigation subfolder contains the following files:
 **Hardware**: Microphone and Arduino for receiving voice commands and sending them to the wheelchair respectively.
 
 
-**### test_audio.py**
+### **test_audio.py**
 
-*** Description**: Tests the functionality of the microphone setup for audio input.
+* **Description**: Tests the functionality of the microphone setup for audio input.
 
-*** Main Functions**: Records and plays back audio from the microphone to ensure it's functioning correctly.
+* **Main Functions**: Records and plays back audio from the microphone to ensure it's functioning correctly.
 
-*** Dependencies**:
+* **Dependencies**:
 
 **Libraries**: pyaudio
 
 **Hardware**: Microphone, typically a USB microphone as specified in the script.
 
-test_speech.py
+### **test_speech.py**
 
-*** Description**: Tests the speech recognition functionality that will be used in the wheelchair control.
+* **Description**: Tests the speech recognition functionality that will be used in the wheelchair control.
 
-*** Main Functions**: Continuously captures audio and prints recognized speech to verify the accuracy and responsiveness of the speech recognition system.
+* **Main Functions**: Continuously captures audio and prints recognized speech to verify the accuracy and responsiveness of the speech recognition system.
 
-*** Dependencies**:
+* **Dependencies**:
 
 **Libraries**: sys, os, time, threading, pyaudio, google.cloud.speech
 
@@ -79,7 +79,7 @@ mosschairkey.json
 **Dependencies**: Used by control_chair_speech.py and test_speech.py.
 
 
-Dependency Flow Chart:
+
 
 
 
