@@ -1,4 +1,4 @@
-Before we get started, note that all of the code for this project is run from an NVIDIA Jetson Nano with Python 3.6.9 installed. 
+Before we get started, note that all Python code for this project is run from an NVIDIA Jetson Nano with Python 3.6.9 installed. The Arduino files (with extension .ino) are uploaded to an Arduino board connected to the NVIDIA Jetson Nano via serial communication. 
 
 In order to connect to your NVIDIA Jetson Nano, you will need access to a monitor, keyboard, and mouse to get the NVIDIA Jetson Nano up and running for the first time. Afterwards, however, it is possible to connect to it remotely by SSH from any laptop/computer. In order to do this, make sure the device you are establishing your remote SSH connection from is connected to the same Wi-Fi network as the NVIDIA Jetson Nano. Then, use your command line to execute the following command: ssh username@nano_ip_address 
 
@@ -197,6 +197,18 @@ This folder contains miscellaneous scripts that are a part of the Jetson Inferen
 
 
 # 3. **Robotic Arm Software**
+
+The main module behind the robotic arm software of this project is an Arduino script controlling the stepper motors of the MOSSChair's robotic arm. Just like the LIDAR-based navigation previously mentioned, the robotic arm was one of the modules that we did not have time to fully implement but still laid the groundwork for. This was done with the goal that future teams could slowly expand on the software modularity of the project and implement additional control functions, including integrating the robotic arm software with the object detection software.
+
+### **robotic_arm_control.ino**
+
+* **Description**: This module controls the movement of a robotic arm by managing multiple servos corresponding to the thumb, index finger, major (majeure) finger, ring finger, pinky, and wrist joints of the MOSSChair's robotic arm (view hardware report for more details).
+
+* **Main Functions**: Initializes servos to specific digital pins, defines motion routines (virtual, rest, max) to move the servos to predefined positions.
+
+* **Dependencies:**
+
+**Hardware**: The module directly interfaces with servo motors, which are connected to designated digital pins on an Arduino board.
 
 
 
