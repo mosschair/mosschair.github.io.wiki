@@ -124,6 +124,17 @@ This navigation subfolder contains the package RPLidar along with its following 
 **Hardware**: RPLidar A1 sensor connected to the NVIDIA Jetson Nano via serial port.
 
 
+## **requirements.txt**
+
+This file contains all the required libraries (and specifically the required version of these libraries) needed to successfully run any python file within the navigation folder. In order to download these requirements without causing further dependency issues, a virtual environment specific to this project must be created.
+
+The following steps can be followed to create a virtual environment with the required dependencies:
+1. Create a virtual environment: python3 -m venv [env name] i.e. python3 -m venv nav_env
+2. Activate the virtual environment: source [env name]/bin/activate i.e. source nav_env/bin/activate
+3. Install all the libraries: pip3 install -r requirements.txt
+
+
+
 
 
 
