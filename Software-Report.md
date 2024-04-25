@@ -1,7 +1,10 @@
 # MOSSChair Software Report
 
 
-Before we get started, note that all Python code for this project is run from an NVIDIA Jetson Nano with Python 3.6.9 installed. The Arduino files (with extension .ino) are uploaded to an Arduino board connected to the NVIDIA Jetson Nano via serial communication. 
+Before diving into the specifics, it's important to note that all Python code for the MOSSChair project is executed on an NVIDIA Jetson Nano with Python version 3.6.9 installed. Additionally, Arduino scripts (file extension .ino) are uploaded to an Arduino board that communicates with the NVIDIA Jetson Nano via serial connection.
+
+
+### **Initial Setup**
 
 In order to connect to your NVIDIA Jetson Nano, you will need access to a monitor, keyboard, and mouse to get the NVIDIA Jetson Nano up and running for the first time. Afterwards, however, it is possible to connect to it remotely by SSH from any laptop/computer. In order to do this, make sure the device you are establishing your remote SSH connection from is connected to the same Wi-Fi network as the NVIDIA Jetson Nano. Then, use your command line to execute the following command: ssh username@nano_ip_address 
 
@@ -25,6 +28,8 @@ The navigation software itself is made of two different parts:
 
 * **requirements.txt**: this file contains all the required libraries to create a working virtual environment for the navigation module of the wheelchair.
 
+
+## **Subcomponents**
 
 ## **control_chair:**
 This navigation subfolder contains the following files:
@@ -167,6 +172,8 @@ No extra software set up is needed for this section. Please ensure your hardware
 
 The object detection software is made of one main module (inference.py) and its dependencies. The object detection folder also contains a "scripts" folder. 
 
+## **Subcomponents**
+
 ### scripts folder
 
 This folder contains miscellaneous scripts that are a part of the Jetson Inference package that can be used to test the functionality of the inference with different types of object detection models.
@@ -202,6 +209,9 @@ This folder contains miscellaneous scripts that are a part of the Jetson Inferen
 # 3. **The Robotic Arm Software**
 
 The main module behind the robotic arm software of this project is an Arduino script controlling the stepper motors of the MOSSChair's robotic arm. Just like the LIDAR-based navigation previously mentioned, the robotic arm was one of the modules that we did not have time to fully implement but still laid the groundwork for. This was done with the goal that future teams could slowly expand on the software modularity of the project and implement additional control functions, including integrating the robotic arm software with the object detection software.
+
+
+## **Subcomponents**
 
 ### **robotic_arm_control.ino**
 
