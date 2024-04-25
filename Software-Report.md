@@ -1,4 +1,4 @@
-The software of the MOSSChair is split into 3 main categories:
+The software of the MOSSChair is split into 3 main categories, all running on an NVIDIA Jetson Nano with Python 3.6.9:
 * The navigation software
 * The object detection software
 * The robotic arm software
@@ -77,6 +77,51 @@ mosschairkey.json
 **Main Functions**: Provides necessary credentials to authenticate and authorize API requests to Google Cloud Speech services.
 
 **Dependencies**: Used by control_chair_speech.py and test_speech.py.
+
+
+## **nav_algorithm:**
+This navigation subfolder contains the package RPLidar along with its following dependant files:
+
+### **navigate.py**
+
+* **Description**: This module utilizes the RPLidar for navigation tasks, processing sensor data to make movement decisions based on object proximity and direction.
+
+* **Main Functions**: Implements functions to determine whether to stop, turn left, or turn right based on object distances and angles.
+
+* **Dependencies:**
+
+**Libraries**: sys, time, rplidar
+
+**External Packages**: RPLidar package for interfacing with the RPLidar hardware.
+
+**Hardware**: RPLidar A1 sensor connected to the NVIDIA Jetson Nano via serial port. 
+
+
+### **rplidar.py**
+
+* **Description**: Provides the interface for interacting with the RPLidar, handling low-level commands and data processing to facilitate lidar operations like scanning and motor control.
+
+* **Main Functions**:  Includes methods for starting/stopping the motor, handling scans, and processing returned data to extract measurements.
+
+* **Dependencies:**
+
+**Libraries**: logging, sys, time, codecs, serial, struct, collections.namedtuple
+
+**Hardware**: RPLidar A1 sensor connected to the NVIDIA Jetson Nano via serial port. 
+
+
+
+### **test.py**
+
+* **Description**: Tests the functionality of the RPLidar by initiating scans and printing out information and health statuses.
+
+* **Main Functions**: Demonstrates how to interact with the RPLidar using the developed API to fetch sensor information and perform scans.
+
+* **Dependencies**:
+
+**Libraries**: rplidar
+
+**Hardware**: RPLidar A1 sensor connected to the NVIDIA Jetson Nano via serial port.
 
 
 
