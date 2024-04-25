@@ -88,11 +88,6 @@ This navigation subfolder contains the following files:
 **Hardware**: Microphone, typically a USB microphone as specified in the script.
 
 
-The files directly used in the control_chair folder are control_chair_keys.py, control_chair_speech.py, and control_chair.ino. The following is a flow chart of what these files depend on to run:
-![image](https://github.com/mosschair/mosschair.github.io/assets/167789006/c65ae543-57f9-4cee-9bc2-da1c1658e136)
-
-
-
 ### **test_speech.py**
 
 * **Description**: Tests the speech recognition functionality that will be used in the wheelchair control.
@@ -111,6 +106,10 @@ mosschairkey.json
 **Main Functions**: Provides necessary credentials to authenticate and authorize API requests to Google Cloud Speech services.
 
 **Dependencies**: Used by control_chair_speech.py and test_speech.py.
+
+The files directly used in the control_chair folder are control_chair_keys.py, control_chair_speech.py, and control_chair.ino. The following is a flow chart of what these files depend on to run:
+
+![image](https://github.com/mosschair/mosschair.github.io/assets/167789006/c65ae543-57f9-4cee-9bc2-da1c1658e136)
 
 
 ## **nav_algorithm:**
@@ -139,7 +138,7 @@ This navigation subfolder contains the package RPLidar along with its following 
 
 * **Dependencies:**
 
-**Libraries**: logging, sys, time, codecs, serial, struct, collections.namedtuple
+**Libraries**: logging, sys, time, codecs, serial, struct
 
 **Hardware**: RPLidar A1 sensor connected to the NVIDIA Jetson Nano via serial port. 
 
@@ -156,6 +155,11 @@ This navigation subfolder contains the package RPLidar along with its following 
 **Libraries**: rplidar
 
 **Hardware**: RPLidar A1 sensor connected to the NVIDIA Jetson Nano via serial port.
+
+Below is the flowchart of the dependencies among the nav_algorithm files:
+
+![image](https://github.com/mosschair/mosschair.github.io/assets/167789006/7697961c-9195-4867-b17a-23b47d0839d4)
+
 
 
 ## **requirements.txt**
@@ -194,7 +198,7 @@ This folder contains miscellaneous scripts that are a part of the Jetson Inferen
 
 **Libraries**: jetson_inference, jetson_utils
 
-**Models**: Utilizes pre-trained models like "ssd-mobilenet-v2" and "ssd-inception-v2" for detecting objects. The choice between models can be adjusted based on detection needs and processing capabilities.
+**Models**: Utilizes pre-trained models like "ssd-mobilenet-v2" and "ssd-inception-v2" for detecting objects. The choice between models can be adjusted based on detection needs and processing capabilities. In this case, the models are pre-trained on Microsoft's COCO dataset.
 
 **Hardware**: NVIDIA Jetson module (specifically utilizing GPU for neural network inference) and a compatible MIPI CSI Camera (in the case of this project, a Raspberry Pi V2 NoIR camera, although any MIPI CSI camera should work).
 
@@ -210,6 +214,9 @@ This folder contains miscellaneous scripts that are a part of the Jetson Inferen
 9. sudo make install
 10. sudo ldconfig
 
+Below is the dependency flow chart for the object detection software:
+
+![image](https://github.com/mosschair/mosschair.github.io/assets/167789006/36e64136-acba-411b-904e-83b9854723ac)
 
 
 # 3. **The Robotic Arm Software**
@@ -229,7 +236,9 @@ The main module behind the robotic arm software of this project is an Arduino sc
 
 **Hardware**: The module directly interfaces with servo motors, which are connected to designated digital pins on an Arduino board.
 
+Below is the dependency flow chart for the robotic arm software:
 
+![image](https://github.com/mosschair/mosschair.github.io/assets/167789006/109115c7-9d20-4c6e-a394-40cc2d5d523b)
 
 
 
