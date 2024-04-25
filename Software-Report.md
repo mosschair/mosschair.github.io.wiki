@@ -156,7 +156,9 @@ This navigation subfolder contains the package RPLidar along with its following 
 
 ## **requirements.txt**
 
-This file contains all the required libraries (and specifically the required version of these libraries) needed to successfully run any python file within the navigation folder. In order to download these requirements without causing further dependency issues, a virtual environment specific to this project must be created.
+This file contains all the required libraries (and specifically the required version of these libraries) needed to successfully run any python file within the navigation folder. Each dependency is on an individual line in the file with the format: [package_name]==[package_version]. For example, a line with 'numpy==1.19.4' indicates that the 1.19.4 version of the numpy library needs to be installed for the code to run correctly. 
+
+In order to download these requirements without causing further dependency issues, a virtual environment specific to this project must be created.
 
 The following steps can be followed to create a virtual environment with the required dependencies:
 1. Create a virtual environment: python3 -m venv [env name] i.e. python3 -m venv nav_env
