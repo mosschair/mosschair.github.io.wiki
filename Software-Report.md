@@ -1,7 +1,16 @@
-The software of the MOSSChair is split into 3 main categories, all running on an NVIDIA Jetson Nano with Python 3.6.9:
+Before we get started, note that all of the code for this project is run from an NVIDIA Jetson Nano with Python 3.6.9 installed. 
+
+In order to connect to your NVIDIA Jetson Nano, you will need access to a monitor, keyboard, and mouse to get the NVIDIA Jetson Nano up and running for the first time. Afterwards, however, it is possible to connect to it remotely by SSH from any laptop/computer. In order to do this, make sure the device you are establishing your remote SSH connection from is connected to the same Wi-Fi network as the NVIDIA Jetson Nano. Then, use your command line to execute the following command: ssh username@nano_ip_address 
+
+You will then be prompted to enter the password that you have set for your NVIDIA Jetson Nano during the initial setup of the device. If the login is successful, you should now be granted access over the Jetson Nano's command line. 
+
+In order to run any of the Python files, run the following command: sudo python3 [file_name].py, i.e. sudo python3 inference.py for a python file named inference.py
+
+The software of the MOSSChair is split into 3 main categories:
 * The navigation software
 * The object detection software
 * The robotic arm software
+
 
 #  1. **The Navigation Software**
 
@@ -147,6 +156,50 @@ The following steps can be followed to create a virtual environment with the req
 3. Install all the libraries: pip3 install -r requirements.txt
 
 
+No extra software set up is needed for this section. Please ensure your hardware is correctly set up by consulting our project's hardware report. 
+
+
+
 # 2. **The Object Detection Software**
+
+The object detection software is made of one main module (inference.py) and its dependencies. The object detection folder also contains a "scripts" folder. 
+
+### scripts folder
+
+This folder contains miscellaneous scripts that are a part of the Jetson Inference package that can be used to test the functionality of the inference with different types of object detection models.
+
+### **inference.py**
+
+* **Description**: This module utilizes the Jetson Inference library to perform object detection using an SSD-Inception-V2 deep learning model on live video input from a camera.
+
+* **Main Functions**:  Sets up the neural network and camera, continuously captures video frames, performs object detection on these frames, and displays the results.
+
+* **Dependencies:**
+
+**Libraries**: jetson_inference, jetson_utils
+
+**Models**: Utilizes pre-trained models like "ssd-mobilenet-v2" and "ssd-inception-v2" for detecting objects. The choice between models can be adjusted based on detection needs and processing capabilities.
+
+**Hardware**: NVIDIA Jetson module (specifically utilizing GPU for neural network inference) and a compatible MIPI CSI Camera (in the case of this project, a Raspberry Pi V2 NoIR camera, although any MIPI CSI camera should work).
+
+**SETUP NOTE**: Because of the fact that the Jetson Inference package used for the inference.py file contains lots of large modules, it was impossible to place everything in this repository. The required packages are however stored on the NVIDIA Jetson Nano and if needed, the required packages can be built by executing the following commands::
+1. sudo apt-get update
+2. sudo apt-get install git cmake libpython3-dev python3-numpy
+3. git clone --recursive --depth=1 https://github.com/dusty-nv/jetson-inference
+4. cd jetson-inference
+5. mkdir build
+6. cd build
+7. cmake ../
+8. make -j$(nproc)
+9. sudo make install
+10. sudo ldconfig
+
+
+
+# 3. **Robotic Arm Software**
+
+
+
+
 
 
