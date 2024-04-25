@@ -7,7 +7,7 @@ The software of the MOSSChair is split into 3 main categories:
 
 The navigation software itself is made of two different parts:
 
-*** The control_chair folder**: this is the main part of the navigation software, and it contains all the functions we have used to implement the different navigation modules of the MOSSChair
+* **The control_chair folder**: this is the main part of the navigation software, and it contains all the functions we have used to implement the different navigation modules of the MOSSChair
 
 *** nav_algorithm folder**: this folder contains code that we have started writing in order to kick start future teams' work towards an autonomous navigation algorithm using LIDAR. Autonomous navigation was one of our reach goals, and despite not having the time to implement it during the scope of this project, the files in this folder might help future teams get started with the implementation of the LIDAR navigation module.
 
