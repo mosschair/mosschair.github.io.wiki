@@ -4,45 +4,78 @@ The software of the MOSSChair is split into 3 main categories:
 * The robotic arm software
 
 **#  1. The Navigation Software**
+
 The navigation software itself is made of two different parts:
+
 *** The control_chair folder**: this is the main part of the navigation software, and it contains all the functions we have used to implement the different navigation modules of the MOSSChair
+
 *** nav_algorithm folder**: this folder contains code that we have started writing in order to kick start future teams' work towards an autonomous navigation algorithm using LIDAR. Autonomous navigation was one of our reach goals, and despite not having the time to implement it during the scope of this project, the files in this folder might help future teams get started with the implementation of the LIDAR navigation module.
+
 *** requirements.txt**: this file contains all the required libraries to create a working virtual environment for the navigation module of the wheelchair.
+
 
 **## control_chair:**
 This navigation subfolder contains the following files:
 
 **### control_chair_keys.py**
+
 *** Description**: This module facilitates key-based control of the wheelchair using a keyboard interface.
+
 *** Main Functions**: Captures key presses to command wheelchair movements such as forward (up arrow), backward (down arrow), turning (right arrow for right turns, left arrow for left turns) and stopping (on key release).
+
 *** Dependencies:**
+
 **Libraries**: serial, curses
+
 **Hardware**: Arduino (commands are sent via serial communication)
+
 **Configurations**: System configurations for serial ports.
 
+
 **### control_chair_speech.py**
+
 *** Description**: Manages voice command recognition to control the wheelchair.
+
 *** Main Functions**: Processes spoken commands to control the wheelchair's movements.
+
 *** Dependencies:**
+
 **Libraries**: sys, os, pyaudio, serial, google.cloud.speech
+
 **External Files**: mosschairkey.json for Google Cloud credentials to use the Speech-to-Text API.
+
 **Hardware**: Microphone and Arduino for receiving voice commands and sending them to the wheelchair respectively.
 
+
 **### test_audio.py**
+
 *** Description**: Tests the functionality of the microphone setup for audio input.
+
 *** Main Functions**: Records and plays back audio from the microphone to ensure it's functioning correctly.
+
 *** Dependencies**:
+
 **Libraries**: pyaudio
+
 **Hardware**: Microphone, typically a USB microphone as specified in the script.
+
 test_speech.py
+
 *** Description**: Tests the speech recognition functionality that will be used in the wheelchair control.
+
 *** Main Functions**: Continuously captures audio and prints recognized speech to verify the accuracy and responsiveness of the speech recognition system.
+
 *** Dependencies**:
+
 **Libraries**: sys, os, time, threading, pyaudio, google.cloud.speech
+
 **External Files**: mosschairkey.json to authenticate Google Cloud API requests.
 mosschairkey.json
+
 **Description**: Stores authentication keys for Google Cloud services used by the speech recognition modules.
+
 **Main Functions**: Provides necessary credentials to authenticate and authorize API requests to Google Cloud Speech services.
+
 **Dependencies**: Used by control_chair_speech.py and test_speech.py.
 
 
