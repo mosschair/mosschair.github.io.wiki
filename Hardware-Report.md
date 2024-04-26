@@ -17,7 +17,6 @@ Note that in future system designs it is recommended to have encoders attached t
 Note: we were not able to attach photos to this Wiki. Please check this [link](https://docs.google.com/document/d/1QzFqxRy9sQWBPlEi_qhS6NUqirSEK9wnMASdOany1nE/edit) for supporting photos.
 
 # Robotic Arm
-
 Below I have the STL files for each of the 3D printed components for the arm:
 
 1.      armtopcover1.stl
@@ -29,7 +28,7 @@ Below I have the STL files for each of the 3D printed components for the arm:
 7.      coverfinger1.stl
 8.      elbowshaftgearV1.stl
 9.      GearHolderV1.stl
-10.   gearpotentioV1.stl
+11.   gearpotentioV1.stl
 11.   HighArmSideV3 (1).stl
 12.   HighArmSideV3.stl
 13.   Index3.stl
