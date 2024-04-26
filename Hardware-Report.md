@@ -1,6 +1,6 @@
 # Motors
 MOSS Chair- Motor Controlling
-![](https://imgur.com/a/om0Jjah)
+[](https://imgur.com/a/om0Jjah)
 
 
 For our motor controlling system we used Copley Controls Accelnet Micro Panel DC powered servo drive for position, velocity, and torque control of AC brushless and DC brush motors. These compact programmable motor drives come with software which helps developers test and tune their motor’s performance, making it an ideal choice for future development.  With a rating of 18 A for peak current and 10A continuous, these servo drives are to support the 250W 24V Brushed DC motors to its current limits. The software and datasheet can be downloaded from under the Accelnet Software and Datasheets:
