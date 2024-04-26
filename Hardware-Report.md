@@ -21,10 +21,10 @@ Below I have the STL files for each of the 3D printed components for the arm:
 
 Additionally, I used several motors to operate the fingers and wrist, these are high torque, low rpm, with a very limited range of motion, about 180 degrees.
 
-	MG946R: These were used for the fingers
+MG946R: These were used for the fingers
 https://www.amazon.com/Mallofusa-MG946R-Digital-Torque-Helicopter/dp/B06Y2B4RRY
 
-	MG996R: This was used for the wrist
+MG996R: This was used for the wrist
 https://www.amazon.com/MG996R-MG996-Metal-Digital-Torque/dp/B093FWR28R
 
 	You could use either or for either the fingers or the wrist. Amazon generally has the same parts as a distributor but cheaper. The arm is designed to fit motors of this exact size, so if you plan on using different ones, or changing the size of the arm, make sure the parts still fit. These motors are also very power hungry, and to run all 5 at once takes about 7V, which the motors will use up fast, so have a lot of batteries, or get a rechargeable power supply, or regulator.
