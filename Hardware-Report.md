@@ -19,51 +19,6 @@ Note: we were not able to attach photos to this Wiki. Please check this [link](h
 # Robotic Arm
 Below I have the STL files for each of the 3D printed components for the arm:
 
-1.      armtopcover1.stl
-2.      armtopcover2.stl
-3.      armtopcover3.stl
-4.      Auriculaire3.stl
-5.      Bolt_entretoise7.stl
-6.      CableHolderWristV5.stl
-7.      coverfinger1.stl
-8.      elbowshaftgearV1.stl
-9.      GearHolderV1.stl
-11.   gearpotentioV1.stl
-11.   HighArmSideV3 (1).stl
-12.   HighArmSideV3.stl
-13.   Index3.stl
-14.   LowArmSideV3 (1).stl
-15.   LowArmSideV3.stl
-16.   Majeure3.stl
-17.   PistonanticlockV2.stl
-18.   PistonbaseantiV2.stl
-19.   PivPotentioSquareV3 (1).stl
-20.   PivPotentioSquareV3.stl
-21.   ReinforcerV2 (1).stl
-22.   ReinforcerV2.stl
-23.   ringfinger3.stl
-24.   robcap3V2.stl
-25.   robpart2V4.stl
-26.   robpart3V4.stl
-27.   robpart4V4.stl
-28.   robpart5V4.stl
-29.   RotaWrist1V4.stl
-30.   RotaWrist2V3.stl
-31.   RotaWrist3V3.stl
-32.   RotcenterV3.stl
-33.   RotGearV6.stl
-34.   RotMitV3.stl
-35.   RotTitV4.stl
-36.   RotWormV5.stl
-37.   servobaseV1.stl
-38.   servoholderV1.stl
-39.   spacerV1.stl
-40.   thumb5.stl
-41.   topsurface6.stl
-42.   topsurfaceUP6.stl
-43.   WristGearsV5.stl
-44.   WristlargeV4.stl
-
 Additionally, I used several motors to operate the fingers and wrist, these are high torque, low rpm, with a very limited range of motion, about 180 degrees.
 	MG946R: These were used for the fingers
 https://www.amazon.com/Mallofusa-MG946R-Digital-Torque-Helicopter/dp/B06Y2B4RRY
