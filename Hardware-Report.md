@@ -1,5 +1,5 @@
-![](https://imgur.com/a/om0Jjah)# Motors
-MOSS Chair- Motor Controlling
+# Motors
+
 
 ![](https://imgur.com/a/om0Jjah)
 
