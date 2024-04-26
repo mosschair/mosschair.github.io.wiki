@@ -17,8 +17,7 @@ Note that in future system designs it is recommended to have encoders attached t
 Note: we were not able to attach photos to this Wiki. Please check this [link](https://docs.google.com/document/d/1QzFqxRy9sQWBPlEi_qhS6NUqirSEK9wnMASdOany1nE/edit) for supporting photos.
 
 # Robotic Arm
-Below I have the link for the STL files for each of the 3D printed components for the arm:
-https://drive.google.com/drive/folders/1A1T1MVl48EUdQwKfm67vMf3K7KZtX5EN?usp=sharing
+[Here](https://drive.google.com/drive/folders/1A1T1MVl48EUdQwKfm67vMf3K7KZtX5EN?usp=sharing)is the link for the STL files for each of the 3D printed components for the arm.
 
 Additionally, I used several motors to operate the fingers and wrist, these are high torque, low rpm, with a very limited range of motion, about 180 degrees.
 
